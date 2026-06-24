@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <style>
+        body {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1350&q=80')
+                center/cover no-repeat;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box {
+            background: rgba(0,0,0,0.6);
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 700px;
+        }
+        .btn-custom { width: 200px; margin: 8px; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h1 class="display-5">Employee Management System</h1>
+<!--    <p class="lead mt-3">A micro-project focused on clean CRUD and DB connectivity.</p>-->
+
+    <div class="mt-4">
+        <a th:href="@{/login}" class="btn btn-primary btn-lg btn-custom">Admin Login</a>
+        <a th:href="@{/register}" class="btn btn-success btn-lg btn-custom">Register Admin</a>
+    </div>
+
+<!--    <p class="mt-4 small text-muted">Designed to be extended with modules like payroll and attendance.</p>-->
+</div>
+</body>
+</html>

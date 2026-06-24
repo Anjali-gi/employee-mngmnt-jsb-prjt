@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #f5f7fa;
+        }
+        .dashboard-title {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .card {
+            border-radius: 12px;
+            transition: 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark shadow-sm">
+    <a class="navbar-brand" href="#">EMS Dashboard</a>
+
+    <div class="d-flex align-items-center">
+        <span class="text-white mr-3">
+            Welcome, <b th:text="${adminName}"></b>
+        </span>
+        <a href="/logout" class="btn btn-outline-light btn-sm">Logout</a>
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="text-center mb-4">
+        <h2 class="dashboard-title">Admin Control Panel</h2>
+<!--        <p class="text-muted">Manage employee data seamlessly.</p>-->
+    </div>
+
+    <div class="row justify-content-center">
+
+        <!-- VIEW EMPLOYEES -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <h5 class="card-title">View Employees</h5>
+<!--                    <p class="card-text text-muted">See all employees in the system.</p>-->
+                    <a href="/employees" class="btn btn-primary btn-block">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADD EMPLOYEE -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Add Employee</h5>
+<!--                    <p class="card-text text-muted">Register a new employee.</p>-->
+                    <a href="/employees/new" class="btn btn-success btn-block">Add</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- LOGOUT -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Logout</h5>
+<!--                    <p class="card-text text-muted">Logout safely from your admin account.</p>-->
+                    <a href="/logout" class="btn btn-danger btn-block">Logout</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
